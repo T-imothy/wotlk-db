@@ -1,0 +1,7 @@
+SET SESSION lock_wait_timeout=20;
+
+
+
+
+
+ALTER TABLE character_db_version CHANGE COLUMN required_14097_01_characters_achievement_failed required_14105_01_characters_playerbot_tables_drop bit;
